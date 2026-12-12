@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:43:30Z",
+  "updated": "2026-12-12T17:26:29Z",
   "manual": {
     "severed-hours": {
       "version": "1.23",
@@ -26,9 +26,9 @@
     },
     "calstfrancis/zerkalo": {
       "downloads": 2,
-      "html_url": "https://github.com/calstfrancis/zerkalo/releases/tag/v0.73.0",
-      "published_at": "2026-12-10T19:52:21Z",
-      "tag_name": "v0.73.0"
+      "html_url": "https://github.com/calstfrancis/zerkalo/releases/tag/v0.73.1",
+      "published_at": "2026-12-12T13:04:15Z",
+      "tag_name": "v0.73.1"
     },
     "calstfrancis/skrizhal": {
       "message": "Not Found",
